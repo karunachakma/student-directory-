@@ -24,12 +24,7 @@ SECRET_KEY = 'django-insecure--s2tprf&_z28lv9nahg5(hh=+g10)re!2v-mh#r48bdirhq86f
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
-
 ALLOWED_HOSTS = ['student-directory-1-q2ue.onrender.com', 'localhost', '127.0.0.1']
-
-
-# Application definition
-
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
