@@ -12,7 +12,6 @@ class Course(models.Model):
 class Student(models.Model):
     name = models.CharField(max_length=120)
     email = models.EmailField(unique=True)
-
     courses = models.ManyToManyField(Course, blank=True)
 
     def __str__(self):
