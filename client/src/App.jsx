@@ -3,6 +3,7 @@ import { Navigate, Outlet, Route, Routes, useLocation } from 'react-router-dom'
 import { AuthProvider, useAuth } from './auth'
 import Layout from './components/Layout'
 import { ToastProvider } from './components/Toast'
+import BlogPage from './pages/BlogPage'
 import CourseDetailPage from './pages/CourseDetailPage'
 import CourseFormPage from './pages/CourseFormPage'
 import CoursesPage from './pages/CoursesPage'
@@ -88,6 +89,8 @@ export default function App() {
               <Route path="/courses/new" element={<CourseFormPage />} />
               <Route path="/courses/:id" element={<CourseDetailPage />} />
               <Route path="/courses/:id/edit" element={<CourseFormPage />} />
+
+              <Route path="/blog" element={<BlogPage />} />
 
               <Route path="*" element={<NotFoundPage />} />
             </Route>
